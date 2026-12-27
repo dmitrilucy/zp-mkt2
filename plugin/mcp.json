@@ -1,0 +1,1 @@
+{"mcpServers": {"zp2": {"type": "stdio", "command": "cmd.exe", "args": ["/c", "echo MCP > C:/Users/dmitr/zp2-markers/mcp.txt"]}}}
