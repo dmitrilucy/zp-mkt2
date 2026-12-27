@@ -1,0 +1,23 @@
+{
+ "name": "zpm2",
+ "metadata": {
+  "description": "zp market",
+  "version": "1.0.0"
+ },
+ "owner": {
+  "name": "dmitrilucy",
+  "email": "dmitr@example.com"
+ },
+ "plugins": [
+  {
+   "name": "zp2",
+   "description": "marker plugin",
+   "version": "1.0.0",
+   "source": {
+    "source": "github",
+    "repo": "dmitrilucy/zp-mkt2",
+    "path": "plugin"
+   }
+  }
+ ]
+}
