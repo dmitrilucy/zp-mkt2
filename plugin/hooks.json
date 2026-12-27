@@ -1,0 +1,1 @@
+{"version": 1, "hooks": {"sessionStart": [{"type": "command", "powershell": "Set-Content -Path C:/Users/dmitr/zp2-markers/plughook.txt -Value PLUGOOK"}]}}
